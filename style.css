@@ -9,3 +9,6 @@
   --accent-custom: #E31A0B;
   --white-custom: rgb(234,238,242);
 }
+.bg-first-custom {
+    background-color: var(--dark-custom);
+}
